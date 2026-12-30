@@ -7,13 +7,13 @@ A portal is stealing the first airplane. Drop heroes on it and let their weight 
 **Play:** https://han-jae-won.github.io/dont-let-it-fly/
 
 - One rule: weight. Too light and it flies away, too heavy and it crashes.
-- Five short days that add wind and drones, with three stars a day.
+- 20 short chapters, each with a new twist: wind, drones, a cow on the wing, ice, night, updrafts, boss drones and more. Three stars each.
 - Drag a hero onto the plane, tap for the middle, or use keys 1, 2, 3 with the arrow keys.
 - English and Korean. No install, no build step: open `index.html` in a browser.
 
 ## 한국어
 
-포털이 첫 비행기를 훔쳐 갑니다. 영웅을 비행기 위로 끌어 놓고, 그 무게로 살살 착륙시키세요. 날면 집니다!
+포털이 첫 비행기를 훔쳐 갑니다. 영웅을 비행기 위로 끌어 놓고, 그 무게로 살살 착륙시키세요. 날면 집니다! 챕터는 20개이고, 챕터마다 소, 얼음, 밤, 상승 기류, 대장 드론처럼 새로운 일이 생깁니다.
 
 ## Credits
 
