@@ -35,12 +35,15 @@ h1,h2,.num,button{font-family:"Black Han Sans","IBM Plex Sans KR",sans-serif;fon
 #days[hidden]{display:none!important}
 #tl{margin:0;padding:0 0 0 20px}#tl li{margin:0 0 7px}#tl li::marker{color:#c0660c}
 #app{position:relative}#dm{position:absolute;inset:0;z-index:5;overflow:hidden}#dm[hidden]{display:none}.demo #hud,.demo #help{visibility:hidden}.demo #mute{z-index:6}.demo #scene{z-index:auto}.demo #tip{visibility:hidden}
-#dc{position:absolute;left:50%;top:10px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 20px);margin:0;padding:8px 18px;border-radius:14px;background:var(--cream);color:var(--ink);box-shadow:0 0 0 3px var(--ink),0 5px 0 3px #0005;font:400 clamp(18px,5vw,27px)/1.2 "Black Han Sans","IBM Plex Sans KR",sans-serif;text-align:center;text-wrap:balance;word-break:keep-all}
-#ds{position:absolute;left:10px;top:84px;min-height:44px;padding:0 16px;border:2px solid var(--cream);border-radius:22px;background:#1b1730cc;color:var(--cream);font-size:17px;cursor:pointer}
-#dg{position:absolute;left:50%;top:24%;transform:translateX(-50%);min-height:64px;padding:0 34px;border:0;border-radius:32px;background:var(--sun);color:var(--ink);font-size:26px;cursor:pointer;box-shadow:0 5px 0 #b57a12;white-space:nowrap}#dg[hidden],#ds[hidden]{display:none}
-.demo #mute{top:84px}#dh{position:absolute;left:-12px;top:-4px;opacity:0;transition:opacity .2s;filter:drop-shadow(0 4px 3px #0006);pointer-events:none;transform-origin:12px 4px}
+#dc{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 20px);margin:0;padding:8px 18px;border-radius:14px;background:var(--cream);color:var(--ink);box-shadow:0 0 0 3px var(--ink),0 5px 0 3px #0005;font:400 clamp(18px,5vw,27px)/1.2 "Black Han Sans","IBM Plex Sans KR",sans-serif;text-align:center;text-wrap:balance;word-break:keep-all}
+#ds{position:absolute;left:10px;top:104px;min-height:44px;padding:0 16px;border:2px solid var(--cream);border-radius:22px;background:#1b1730cc;color:var(--cream);font-size:17px;cursor:pointer}
+#dg{position:absolute;left:50%;top:24%;transform:translateX(-50%);min-height:64px;padding:0 34px;border:0;border-radius:32px;background:var(--sun);color:var(--ink);font-size:26px;cursor:pointer;box-shadow:0 5px 0 #b57a12;white-space:nowrap}#dg[hidden],#ds[hidden],#dx[hidden]{display:none}
+.demo #mute{top:104px}#dh{position:absolute;left:-12px;top:-4px;opacity:0;transition:opacity .2s;filter:drop-shadow(0 4px 3px #0006);pointer-events:none;transform-origin:12px 4px}
 #gauge.hi{animation:hi .5s ease-in-out infinite alternate}@keyframes hi{from{box-shadow:0 0 0 3px #1b1730,0 0 0 5px #d9a03c}to{box-shadow:0 0 0 3px #1b1730,0 0 0 7px #fff6df,0 0 14px 7px #ffc94aaa}}
 #hv{width:100%;min-height:48px;margin:8px 0 0;border:0;border-radius:24px;background:var(--panel);color:var(--cream);font-size:19px;cursor:pointer}
+#dc small{display:block;font:700 14px/1.3 "IBM Plex Sans KR",sans-serif;color:#7a4b10}
+#db{position:absolute;left:10px;right:10px;top:6px;display:flex;gap:5px}#db i{flex:1;height:5px;border-radius:3px;background:#fff6df44;overflow:hidden}#db b{display:block;height:100%;background:var(--sun);transform-origin:left}
+#dx{position:absolute;left:10px;top:156px;min-height:44px;padding:0 16px;border:2px solid var(--cream);border-radius:22px;background:#1b1730cc;color:var(--cream);font-size:17px;cursor:pointer}
 #hud .late{color:#ff9d8a}
 #wind{text-align:center;white-space:nowrap}
 #wind .num{font-size:22px;height:30px;display:flex;align-items:center;justify-content:center;gap:6px}
@@ -127,7 +130,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
     <div id="btns"></div>
   </div>
 </div>
-<div id="dm" hidden><p id="dc" aria-live="polite"></p><button id="ds"></button><button id="dg"></button><svg id="dh" width="52" height="60" viewBox="0 0 52 60" aria-hidden="true"><path d="M15 4q5-3 8 3l5 17 3-1q4-2 6 2 5-2 7 3 5-1 6 5l1 12q0 13-13 14-13 1-19-8L4 36q-3-6 3-8 4-1 9 6L11 11q-1-5 4-7z" fill="#fff" stroke="#1b1730" stroke-width="3.500" stroke-linejoin="round"/></svg></div>
+<div id="dm" hidden><div id="db" aria-hidden="true"></div><p id="dc" aria-live="polite"></p><button id="ds"></button><button id="dx"></button><button id="dg"></button><svg id="dh" width="52" height="60" viewBox="0 0 52 60" aria-hidden="true"><path d="M15 4q5-3 8 3l5 17 3-1q4-2 6 2 5-2 7 3 5-1 6 5l1 12q0 13-13 14-13 1-19-8L4 36q-3-6 3-8 4-1 9 6L11 11q-1-5 4-7z" fill="#fff" stroke="#1b1730" stroke-width="3.500" stroke-linejoin="round"/></svg></div>
 <dialog id="hd" aria-label="Help">
   <div id="hb" tabindex="-1" autofocus></div>
   <button id="hx"></button>
@@ -223,7 +226,7 @@ en:{time:'Time',alt:'Height',day:'Day',score:'Score',up:'It flies!',safe:'Just r
   hero:{shield:['Shield','stays long','Light and patient. Keeps the weight steady.'],suit:['Jet','leaves fast','The lightest. Good for the last few meters.'],hammer:['Hammer','heaviest','Pulls you away from the portal and zaps every drone nearby.']},w:'Weight',
   spot:['Left','Middle','Right'],calm:'Calm',winds:['Breeze','Wind','Gale'],nextW:(n,a)=>`In ${n}s: ${a}`,wait:n=>`${n} is still getting ready`,
   tip:{teach:'Drag a hero onto the plane!',right:'Left wing is low. Drop on the right!',left:'Right wing is low. Drop on the left!',fastLow:'Too fast to land! Wait!',heavy:'Too heavy! Let a hero jump off',portal:'Portal! Send someone heavy!',light:'Too light, it is flying! Add weight!',soft:'Lovely. Set it down gently',good:'Just right. Keep it in the green!'},
-  skip:'Skip',tryit:'Now you try!',video:'Watch how to play',demo:['The portal pulls the plane up. If it flies, you lose!','Drag a hero onto the plane.','The weight brings it down. Keep the needle in the green!','Tilting? Drop a hero on the other wing.','Red is too heavy! Wait for a hero to jump off.','Back in the green. Touch down softly...','Landed! That is how you win.'],paper:'The Daily Sand',date:d=>`December ${13+d}, 1903`,stars:['Landed','Softly','Level'],
+  skip:'Skip',tryit:'Now you try!',video:'Watch how to play',nextc:'Next ▶',ch:['Weight','Wind','Drones','How you lose','Stars'],demo:[['The portal pulls the plane up. If it flies, you lose!','Drag a hero onto the plane.','The weight brings it down. Keep the needle in the green!','Tilting? Drop a hero on the other wing.','Red is too heavy! Wait for a hero to jump off.','Back in the green. Touch down softly...','Landed! That is how you win.'],['Wind lifts the plane and pushes heroes sideways.','The marks on the wings show the real landing spot.'],['A drone lifts the wing it grabs.','Drop a hero nearby to knock it off!','Hammer zaps every drone around it.'],['Touch the portal, and you lose.'],['Land in the red, and it crashes.'],['Land tipped over 12°, and it crashes too.'],['Three stars a day: landed, softly, level!','Stop the flight for five days to save history!']],paper:'The Daily Sand',date:d=>`December ${13+d}, 1903`,stars:['Landed','Softly','Level'],
   win:[['Plane stays put!','A crowd of three goes home happy.'],['Wind blows, plane does not!','Locals praise "a very heavy crew".'],['Drones tug, heroes sit!','The portal is said to be annoyed.'],['Flight fails again!','The pilot calls it "my best failure yet".'],['First flight fails for good!','History is safe, and the portal has given up.']],
   lose:{portal:['Oh no, it flew!','The portal has the plane. Add weight sooner.'],fast:['Crunch!','Too many heroes on board. Go light near the ground.'],tilt:['Wing first!','Good speed, but it was tipped over 12°. Balance the wings.'],time:['Portal wide open!','Time ran out. Come down faster.']},
   stat:(s,k)=>`${s} points`+(k?` · ${k} drones down`:''),closed:'Failed perfectly!',tips:{portal:'Tip: Hammer first, then add a Shield',fast:'Tip: near the ground, wait for a jump',tilt:'Tip: drop on the wing that is up',time:'Tip: heavier is faster. Stay near the red'},
@@ -235,7 +238,7 @@ ko:{time:'남은 시간',alt:'고도',day:'날짜',score:'점수',up:'날아간�
   hero:{shield:['방패','오래 버팀','가볍고 오래 버팁니다. 무게를 꾸준히 유지할 때 좋습니다.'],suit:['슈트','금방 떠남','가장 가볍습니다. 착륙 직전에 좋습니다.'],hammer:['망치','번개 광역','포털이 가까울 때 좋고, 주변 드론을 한꺼번에 칩니다.']},w:'무게',
   spot:['왼쪽','가운데','오른쪽'],calm:'잔잔',winds:['약풍','바람','강풍'],nextW:(n,a)=>`${n}초 뒤 ${a}`,wait:n=>`${n} 영웅은 아직 준비 중이에요`,
   tip:{teach:'영웅을 비행기 위로 끌어 놓으세요!',right:'왼쪽이 내려갔어요. 오른쪽에 떨어뜨리세요',left:'오른쪽이 내려갔어요. 왼쪽에 떨어뜨리세요',fastLow:'착륙하기엔 너무 빨라요! 기다리세요',heavy:'너무 무거워요. 뛰어내릴 때까지 기다리세요',portal:'포털이 코앞이에요! 무거운 영웅을 부르세요',light:'가벼워서 날고 있어요! 무게를 더하세요',soft:'좋아요, 이대로 살살 내려앉으세요',good:'딱 좋은 무게예요. 초록 칸을 지키세요'},
-  skip:'건너뛰기',tryit:'직접 해 보기',video:'게임 방법 영상 보기',demo:['포털이 비행기를 끌어 올려요. 날면 집니다!','영웅을 끌어서 비행기 위에 놓으세요.','무게로 내려갑니다. 바늘을 초록 칸에 두세요!','기울었나요? 반대쪽 날개에 놓으세요.','빨강은 너무 무거워요! 뛰어내릴 때까지 기다리세요.','다시 초록 칸! 이대로 살살 내려가면...','착륙 성공! 이렇게 하면 이깁니다.'],paper:'모래언덕 일보',date:d=>`1903년 12월 ${13+d}일`,stars:['착륙','살살','수평'],
+  skip:'건너뛰기',tryit:'직접 해 보기',video:'게임 방법 영상 보기',nextc:'다음 ▶',ch:['무게','바람','드론','이러면 실패','별'],demo:[['포털이 비행기를 끌어 올려요. 날면 집니다!','영웅을 끌어서 비행기 위에 놓으세요.','무게로 내려갑니다. 바늘을 초록 칸에 두세요!','기울었나요? 반대쪽 날개에 놓으세요.','빨강은 너무 무거워요! 뛰어내릴 때까지 기다리세요.','다시 초록 칸! 이대로 살살 내려가면...','착륙 성공! 이렇게 하면 이깁니다.'],['바람은 비행기를 띄우고 영웅을 옆으로 밀어요.','날개 위 표시가 실제로 떨어질 자리예요.'],['드론이 붙으면 그쪽 날개가 들려요.','가까이에 영웅을 놓으면 알아서 떼어 냅니다!','망치는 번개로 주변 드론을 한꺼번에 칩니다.'],['포털에 닿으면 실패!'],['빨간 속도로 땅에 닿으면 추락!'],['12° 넘게 기운 채 닿아도 실패!'],['별은 하루에 세 개: 착륙, 살살, 수평!','5일 동안 비행을 막아 역사를 지키세요!']],paper:'모래언덕 일보',date:d=>`1903년 12월 ${13+d}일`,stars:['착륙','살살','수평'],
   win:[['비행기, 꼼짝도 안 해!','구경꾼 세 명, 흐뭇하게 귀가.'],['바람은 불어도 비행은 없다!','주민들 "승무원이 아주 무겁더라".'],['드론은 당기고 영웅은 앉고!','포털이 언짢아한다는 소문.'],['비행 또 실패!','조종사 "역대 최고의 실패였다".'],['첫 비행, 끝내 실패!','역사는 무사하고 포털은 포기했다.']],
   lose:{portal:['이런, 날아 버렸다!','비행기가 포털에 빨려 갔습니다. 더 일찍 무게를 실으세요.'],fast:['쿵! 추락','영웅이 너무 많았습니다. 땅이 가까우면 가볍게 가세요.'],tilt:['날개부터 쿵!','속도는 좋았지만 12° 넘게 기울었습니다. 양쪽 무게를 맞추세요.'],time:['포털 활짝 열려!','시간이 다 됐습니다. 더 과감하게 내려가세요.']},
   stat:(s,k)=>`${s}점`+(k?` · 드론 ${k}대 격추`:''),closed:'완벽한 실패입니다!',tips:{portal:'팁: 망치를 먼저, 이어서 방패를 태우세요',fast:'팁: 땅 근처에서는 뛰어내리길 기다리세요',tilt:'팁: 들린 쪽 날개에 떨어뜨리세요',time:'팁: 무거울수록 빨라요. 빨강 가까이 두세요'},
@@ -439,7 +442,7 @@ function events(){
     else if(e.t==='leave'||e.t==='slip'){bodies.push({k:e.k,x:p[0],y:p[1],vx:(e.x<0?-1:1)*(e.t==='slip'?80:55),vy:e.t==='slip'?-30:-200,r:0,vr:e.t==='slip'?4*Math.sign(e.x):0,chute:0});if(e.t==='slip'){snd.slip();pops.push({x:p[0],y:p[1]-30,s:t_('slip'),l:1.1})}}
     else if(e.t==='atk'){snd[e.k]();const a=pt(e.x,S*.18);for(const t of e.to){const b=dronePos(t);bolts.push({k:e.k,a,b,l:e.k==='shield'?.22:.13,m:e.k==='shield'?.22:.13})}}
     else if(e.t==='drop'||e.t==='wind'||e.t==='attach')snd[e.t]();
-    else if(e.t==='end'){if(demo){mode='end';endT=0;press=null;snd.win();dust(14,.6)}else finish()}
+    else if(e.t==='end')finish();
   }}
 // 결과는 그날의 신문으로 알린다. 사진은 방금 끝난 장면을 그대로 찍은 것
 function snap(){const k=$('ph'),g=k.getContext('2d'),w=Math.min(W,S*2.5),h=w*.75,x=(W-w)/2,y=Math.max(0,Math.min(H-h,wy(G.alt)+S*.1-h*.55));g.drawImage(cv,x*D,y*D,w*D,h*D,0,0,k.width,k.height)}
@@ -453,6 +456,7 @@ function finish(){
   mode='end';endT=0;press=null;const e=G.end,[x,y]=[W/2,gy],now=G;
   if(e.win){snd.win();dust(14,.6);puff(x-S*.3,y,14,['#f5d08a','#fff'],110);puff(x+S*.3,y,14,['#f5d08a','#fff'],110)}
   else{e.why==='portal'?snd.suck():snd.lose();if(e.why==='fast'||e.why==='tilt'){shake=26;puff(x,y-20,46,['#fff4d6','#f5d08a','#ffd76b','#ff5a45'],240);for(let i=0;i<16;i++)bodies.push({wood:i%3,x:x+(Math.random()-.5)*S*1.5,y:y-S*.2,vx:(Math.random()-.5)*380,vy:-160-Math.random()*280,r:i,vr:(Math.random()-.5)*16,n:12+Math.random()*S*.16});dust(26,1)}else shake=12}
+  if(demo)return;
   if(e.win){const n=e.st.filter(Boolean).length;if(n>stars[G.dayNo]){stars[G.dayNo]=n;mem('stars',JSON.stringify(stars))}}
   else if(e.why==='portal')snap();
   setTimeout(()=>{if(G!==now)return;if(e.why!=='portal')snap();showEnd();$('over').className='end';$('over').hidden=false;if(e.win)e.st.forEach((q,i)=>q&&tone(660+i*220,680+i*220,.22,'triangle',.3,.35+i*.16))},e.win?1700:900);
@@ -488,7 +492,7 @@ function applyLang(){
   const row=([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`,p=(...a)=>a.map(x=>`<p>${x}</p>`).join('');
   $('hb').innerHTML=`<h2>${q.help}</h2><p><b>${h.goal}</b></p><button id="hv">▶ ${q.video}</button><h3>${h.weigh}</h3>${p(h.g)}<div id="hg"><span>${q.up}</span><span>${q.safe}</span><span>${q.crash}</span></div>${p(h.up,h.down)}<h3>${h.drop}</h3><dl>${[h.d1,h.d2,h.d3].map(row).join('')}</dl><h3>${h.heroes}</h3><div id="hh">${Object.entries(HERO).map(([k,o])=>`<div><canvas width="168" height="168"></canvas><span><b>${q.hero[k][0]} · ${q.w} ${o.w}</b>${q.hero[k][2]}</span></div>`).join('')}</div><h3>${h.lift}</h3>${p(h.l1,h.l2,h.l3)}<h3>${h.tip}</h3><ul id="tl">${h.tl.map(x=>`<li>${x}</li>`).join('')}</ul><h3>${h.star}</h3>${p(h.s1)}<h3>${h.made}</h3>${p(h.credit)}`;
   Object.keys(HERO).forEach((k,i)=>portrait($('hh').children[i].firstChild,k,1.95));
-  $('hv').onclick=()=>{hd.close();const back=mode==='title'?toTitle:start;openDemo(back)};$('ds').textContent=q.skip;
+  $('hv').onclick=()=>{hd.close();const back=mode==='title'?toTitle:start;openDemo(back)};$('ds').textContent=q.skip;$('dx').textContent=q.nextc;
   $('lang').textContent=q.other;$('lang').lang=lang==='en'?'ko':'en';$('lang').ariaLabel=lang==='en'?'한국어':'English';
   if(mode==='title'){$('tt').textContent=q.title;$('ti').textContent=q.intro;$('go').textContent=q.play;set('tip',q.tip.teach)}else if(mode==='end')showEnd();
   drawDays();tipKey=''}
@@ -552,7 +556,7 @@ function draw(dt){
       c.font='17px "Black Han Sans",sans-serif';c.textAlign='center';c.lineJoin='round';c.lineWidth=5;c.strokeStyle=INK;const y=on?-31:-10;c.strokeText(n,x,y);c.fillStyle=on?'#ffc94a':'#fff6df';c.fillText(n,x,y);c.globalAlpha=1}
     const z=S/165;
     for(const h of G.heroes){c.save();c.translate(h.x*S,-1);c.scale(z,z);if(Math.abs(h.vx)>.05)c.rotate(-h.vx*.5);if(h.life<1.5&&Math.sin(t*22)>0)c.globalAlpha=.55;ell(c,1,1,15,2.5,'#7a4a2c66');if(h.atk>0&&!calm){const q=Math.sin(h.atk/.25*Math.PI);h.k==='hammer'?(c.translate(0,-9*q),c.rotate(-.16*q)):h.k==='shield'?(c.translate(-3*q,-2*q),c.rotate(-.14*q)):(c.translate(-4*q,0),c.rotate(-.07*q))}hero(c,h.k,t+h.x+2,h.atk);c.globalAlpha=1;
-      rr(c,-15,-78,30,7,3.5,INK);rr(c,-13,-76,26*Math.max(0,h.life)/HERO[h.k].stay,3,1.5,h.life<1.5?'#ff6a55':'#8dea9a');c.restore()}
+      rr(c,-15,-78,30,7,3.5,INK);rr(c,-13,-76,26*Math.max(0,Math.min(1,h.life/HERO[h.k].stay)),3,1.5,h.life<1.5?'#ff6a55':'#8dea9a');c.restore()}
     c.restore();
     if(mode!=='end')for(const h of G.falling){const q=h.t/.55,[x,y2]=pt(h.x),x0=x-G.wind*40;c.save();c.translate(x0+(x-x0)*q,-50+(y2+50)*q*q);c.scale(z,z);c.strokeStyle='#fff';c.lineWidth=2;for(const i of[-10,0,10]){c.beginPath();c.moveTo(i,-68);c.lineTo(i,-104);c.stroke()}hero(c,h.k,t);c.restore()}
     for(const d of G.drones)if(d.p>0){const[x,y2]=dronePos(d);c.save();c.translate(x,y2+Math.sin(t*5+d.id*9)*2);drone(c,S/165*(.4+.6*d.p),d.hit,t+d.id);c.restore()}
@@ -570,7 +574,7 @@ function draw(dt){
   for(const q of rings){q.l-=dt;const m=1-Math.max(0,q.l)/.35;add(glowG,q.x,q.y,1+m*2.2,1-m);c.globalAlpha=1-m;c.strokeStyle='#fff3c4';c.lineWidth=7*(1-m)+1;c.beginPath();c.arc(q.x,q.y,10+S*.33*m,0,TAU);c.stroke();c.globalAlpha=1}rings=rings.filter(q=>q.l>0);
   bodies=bodies.filter(b=>!b.dead);
   for(const p of parts){p.l-=dt;p.vy+=p.g*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;c.globalAlpha=Math.min(1,Math.max(0,p.l*3));if(p.big){p.r+=16*dt;p.vx*=1-1.6*dt}ell(c,p.x,p.y,p.r,p.r,p.f)}c.globalAlpha=1;parts=parts.filter(p=>p.l>0);
-  c.textAlign='center';c.font='24px "Black Han Sans",sans-serif';c.lineJoin='round';for(const p of pops){p.l-=dt;p.y-=40*dt;c.globalAlpha=Math.min(1,Math.max(0,p.l*3));c.strokeStyle=INK;c.lineWidth=5;const x=Math.max(40,Math.min(W-40,p.x));c.strokeText(p.s,x,p.y);c.fillStyle='#ffc94a';c.fillText(p.s,x,p.y)}c.globalAlpha=1;pops=pops.filter(p=>p.l>0);
+  c.textAlign='center';c.font='24px "Black Han Sans",sans-serif';c.lineJoin='round';for(const p of pops){p.l-=dt;p.y-=(p.big?6:40)*dt;c.font=(p.big?S*.36:24)+'px "Black Han Sans",sans-serif';c.globalAlpha=Math.min(1,Math.max(0,p.l*3));c.strokeStyle=INK;c.lineWidth=5;const x=Math.max(40,Math.min(W-40,p.x));c.strokeText(p.s,x,p.y);c.fillStyle='#ffc94a';c.fillText(p.s,x,p.y)}c.globalAlpha=1;pops=pops.filter(p=>p.l>0);
   c.restore();c.drawImage(front,0,0,W,H);
   // 지금 뜨는지 가라앉는지 비행기 옆에서 바로 보이는 화살표
   if(mode==='play'&&G.t>0){const v=G.v,up=v<-.08,fast=v>RULE.safeV,n=up?3:fast?3:v>.08?1:0,col=up?'#ff4fa8':fast?'#ff5a45':'#58d8a6',dir=up?-1:1;
@@ -584,7 +588,7 @@ function draw(dt){
   if(press?.in){c.save();c.globalAlpha=.85;c.translate(press.px,press.py+S*.16);c.scale(S/165,S/165);hero(c,press.k,t);c.restore()}
 }
 let last=0,acc=0;
-function advance(dt){if(demo)demoStep(dt);if(mode==='play'&&!teach){acc+=dt;while(acc>=1/60&&mode==='play'){acc-=1/60;G.step(1/60);events()}}tip(dt);draw(dt);hud();music()}
+function advance(dt){if(demo)demoStep(dt);if(mode==='play'&&!teach&&!(demo&&demo.t<(SCENES[demo.s].hold||0))){acc+=dt;while(acc>=1/60&&mode==='play'){acc-=1/60;G.step(1/60);events()}}tip(dt);draw(dt);hud();music()}
 function frame(n){const dt=Math.min(.05,(n-last)/1000||0);last=n;if(!document.hidden&&!hd.open)advance(dt);ambience(hd.open||document.hidden);requestAnimationFrame(frame)}
 const ro=new ResizeObserver(resize);ro.observe($('scene'));resize();
 /* ---------- 음악: 1900년대 래그타임풍 반주를 그때그때 만들어 낸다 ---------- */
@@ -625,27 +629,47 @@ function ambience(quiet){
 document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():ac.resume()});
 /* ---------- 게임 방법 영상: 실제 게임을 정해진 대본대로 움직여 보여 준다 ---------- */
 let demo=null;
-// at: 손을 대는 때, k: 영웅, d: 자리. 끌어 놓는 데 DRAG초
-const DRAG=1.5,ACTS=[{at:2.2,k:'hammer',d:0},{at:5,k:'shield',d:-1},{at:7.6,k:'shield',d:1}],CAPS=[0,2,4.3,7.2,9.8,11.7];
+const DRAG=1.5,hr=(k,x,life=99)=>({k,x,vx:0,life,cd:.35,age:0,atk:0}),dr=(x,p)=>({x,p,hp:RULE.droneHp,att:false,hit:0,id:Math.random()});
+// ch: 장, len: 길이(초), acts: 손을 대는 때·영웅·자리, caps: 자막이 바뀌는 때, hi: 계기판을 비추는 자막 번호
+const SCENES=[
+  {ch:0,len:16.8,set:{alt:3},acts:[[2.2,'hammer',0],[5,'shield',-1],[7.6,'shield',1]],caps:[0,2,4.3,7.2,9.8,11.7,14.4],hi:[2,4]},
+  {ch:1,len:8.6,set:{alt:7,windTo:.95,windT:99,windNext:.95,heroes:[hr('hammer',0)]},acts:[[3.4,'shield',-1]],caps:[0,3.2]},
+  {ch:2,len:13,set:{alt:12,heroes:[hr('shield',-.3),hr('shield',-.1)],drones:[dr(.8,.2),dr(-.8,-3),dr(-.6,-3.1)]},acts:[[3.4,'suit',1],[7.8,'hammer',0]],caps:[0,3.2,7.4]},
+  {ch:3,len:4.4,hold:.6,set:{alt:37.4,v:-1.2},acts:[],caps:[0]},
+  {ch:3,len:4.4,hold:.6,set:{alt:4,v:2,heroes:[hr('hammer',0),hr('shield',-.6),hr('shield',.6)]},acts:[],caps:[0]},
+  {ch:3,len:4.4,hold:1.4,set:{alt:1.2,v:1,tilt:16,heroes:[hr('shield',.3),hr('shield',.55),hr('suit',.75)]},acts:[],caps:[0]},
+  {ch:4,len:1e9,set:{alt:1.7,v:.8,heroes:[hr('shield',-.6),hr('shield',.6),hr('suit',0)]},acts:[],caps:[0,4.4]}];
 function openDemo(after){
-  audio();demo={after,teach,t:0,i:0,cap:-1};teach=false;press=null;keys.clear();G=newSim(7,0);G.alt=3;parts=[];bolts=[];bodies=[];pops=[];rings=[];shake=0;card=0;beat=0;nextNote=0;mode='play';mem('intro','1');
-  $('over').hidden=true;$('panel').inert=true;$('app').classList.add('demo');$('dm').hidden=false;$('dg').hidden=true;$('ds').hidden=false}
+  audio();demo={after,teach};teach=false;keys.clear();mem('intro','1');beat=0;nextNote=0;
+  $('over').hidden=true;$('panel').inert=true;$('app').classList.add('demo');$('dm').hidden=false;$('dg').hidden=true;$('ds').hidden=$('dx').hidden=false;
+  $('db').innerHTML='<i><b></b></i>'.repeat(5);scene(0)}
+function scene(i){
+  const s=SCENES[i];demo.s=i;demo.t=0;demo.i=0;demo.cap=-1;press=null;for(const b of $('btns').children)b.classList.remove('on');
+  G=newSim(7,0);Object.assign(G,s.set,{heroes:(s.set.heroes||[]).map(h=>({...h})),drones:(s.set.drones||[]).map(d=>({...d}))});
+  parts=[];bolts=[];bodies=[];pops=[];rings=[];shake=0;card=0;mode='play';endT=0}
+// 다음 장으로 건너뛰기
+function nextChapter(){const c=SCENES[demo.s].ch,i=SCENES.findIndex(s=>s.ch>c);i<0?closeDemo():scene(i)}
 function closeDemo(){
   const q=demo;if(!q)return;demo=null;teach=q.teach;press=null;for(const b of $('btns').children)b.classList.remove('on');
   $('panel').inert=false;$('app').classList.remove('demo');$('dm').hidden=true;$('gauge').classList.remove('hi');q.after()}
 function demoStep(dt){
-  const q=demo;q.t+=dt;const A=ACTS[q.i],hand=$('dh');let show=false;
-  if(A&&mode==='play'&&q.t>=A.at-.6){
-    show=true;const b=$('b-'+A.k),o=$('app').getBoundingClientRect(),s=$('scene').getBoundingClientRect(),r=b.getBoundingClientRect(),e0=(q.t-A.at)/DRAG,e=Math.max(0,Math.min(1,e0)),m=e*e*(3-2*e);
-    const x0=r.left+r.width/2,y0=r.top+r.height*.45,[tx,ty]=pt(G.landX(A.d),S*.12),x=x0+(s.left+tx-x0)*m,y=y0+(s.top+ty-y0)*m;
-    if(e0>=0){b.classList.add('on');press={k:A.k,b,x:x0,d:A.d,px:x-s.left,py:y-s.top,in:y<s.bottom-4}}
+  const q=demo;q.t+=dt;if(q.t>=SCENES[q.s].len)scene(q.s+1);
+  const s=SCENES[q.s],A=s.acts[q.i],hand=$('dh');let show=false;
+  if(A&&mode==='play'&&q.t>=A[0]-.6){
+    show=true;const[at,k,d]=A,b=$('b-'+k),o=$('app').getBoundingClientRect(),z=$('scene').getBoundingClientRect(),r=b.getBoundingClientRect(),e0=(q.t-at)/DRAG,e=Math.max(0,Math.min(1,e0)),m=e*e*(3-2*e);
+    const x0=r.left+r.width/2,y0=r.top+r.height*.45,[tx,ty]=pt(G.landX(d),S*.12),x=x0+(z.left+tx-x0)*m,y=y0+(z.top+ty-y0)*m;
+    if(e0>=0){b.classList.add('on');press={k,b,x:x0,d,px:x-z.left,py:y-z.top,in:y<z.bottom-4}}
     hand.style.transform=`translate(${x-o.left}px,${y-o.top}px) scale(${e0<0?1.25:1})`;
-    if(e0>=1.15){b.classList.remove('on');press=null;G.drop(A.k,A.d);q.i++}}
+    if(e0>=1.15){b.classList.remove('on');press=null;G.drop(k,d);q.i++}}
   hand.style.opacity=show?1:0;
-  let n=CAPS.filter(a=>q.t>=a).length-1;if(mode==='end')n=6;
-  if(n!==q.cap){q.cap=n;$('dc').textContent=L[lang].demo[n];$('gauge').classList.toggle('hi',n===2||n===4);if(n===6){$('dg').textContent=L[lang].tryit}}
-  if(mode==='end'&&endT>.9&&$('dg').hidden){$('dg').hidden=false;$('ds').hidden=true;$('dg').focus({preventScroll:true})}}
-$('ds').onclick=$('dg').onclick=closeDemo;
+  const n=s.caps.filter(a=>q.t>=a).length-1,last=q.s===SCENES.length-1;
+  if(n!==q.cap){q.cap=n;const l=L[lang];$('dc').innerHTML=`<small>${s.ch+1}/5 ${l.ch[s.ch]}</small>${l.demo[q.s][n]}`;$('gauge').classList.toggle('hi',!!s.hi?.includes(n));$('dg').textContent=l.tryit}
+  // 장마다 한 칸씩 차는 진행 막대
+  const len=(a,b)=>a+Math.min(b.len,6),all=SCENES.filter(x=>x.ch===s.ch).reduce(len,0),was=SCENES.slice(0,q.s).filter(x=>x.ch===s.ch).reduce(len,0),me=Math.min(s.len,6);
+  [...$('db').children].forEach((e,i)=>e.firstChild.style.transform=`scaleX(${i<s.ch?1:i>s.ch?0:Math.min(1,(was+me*Math.min(1,q.t/Math.min(s.len,6.5)))/all)})`);
+  if(last&&mode==='end'&&!q.star){q.star=1;for(const i of[-1,0,1]){pops.push({x:W/2+i*S*.5,y:wy(0)-S*.55,s:'★',l:3.2+i*.2,big:1});tone(660+i*220,680+i*220,.22,'triangle',.3,.3+i*.16)}}
+  if(last&&q.t>4.6&&$('dg').hidden){$('dg').hidden=false;$('ds').hidden=$('dx').hidden=true;$('dg').focus({preventScroll:true})}}
+$('ds').onclick=$('dg').onclick=closeDemo;$('dx').onclick=nextChapter;
 // 표지 장면
 function titleScene(){G.alt=33;G.tilt=-6;G.drones=[{x:-.8,p:1,att:true,hp:3,hit:0,id:.2},{x:.6,p:1,att:true,hp:3,hit:0,id:.7}];G.heroes=[['shield',-.42],['hammer',.05],['suit',.86]].map(([k,x])=>({k,x,vx:0,life:HERO[k].stay,atk:0}))}
 titleScene();applyLang();
